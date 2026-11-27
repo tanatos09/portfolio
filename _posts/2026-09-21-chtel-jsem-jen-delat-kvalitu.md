@@ -1,5 +1,3 @@
----
-
 layout: post
 title: "Chtěl jsem dělat kvalitu. Nikdo mi neřekl, že to znamená chodit po hale s páskou."
 date: 2026-09-21

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Tady se na záznamy nehraje."
-date: 2028-09-07
+date: 2026-11-27
 category: "Kvalita × IT"
 project: qualityalibi
 excerpt: "Reklamace, na kterou se zapomnělo. Rozhodnutí bez mě. A věta, po které jsem si řekl, že si budu psát vlastní záznamy — ne proto, že bych chtěl, ale proto, že jinak nemám nic."

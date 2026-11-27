@@ -1,11 +1,11 @@
 ---
 layout: post
 title: "Chtěl jsem dělat kvalitu. Teď si na ni asi napíšu aplikaci."
-date: 2028-09-14
+date: 2026-11-30
 category: "Kvalita × IT"
 project: qualityalibi
 excerpt: "Nezačalo to nápadem na aplikaci. Začalo to tím, že jsem zjistil, kolik věcí ve výrobě prostě nikdo nezapisuje — a kolikrát se stejnou informaci píše znovu na jiné místo."
-image: "/assets/images/posts/qualityalibi.webp"
+image: "/assets/images/posts/kvalita-it.webp"
 image_alt: "Pracovní stůl s notebookem, dokumentací a měřidly."
 reading_time: 5
 demo: false
@@ -33,12 +33,22 @@ Tomu, co z toho postupně vznikalo, jsem začal říkat QualityAlibi. Bez velké
 
 ---
 
-## Kde to je teď
+## Kde to bylo tehdy
 
-QualityAlibi zatím prakticky neexistuje.
+V tu chvíli QualityAlibi prakticky neexistovalo.
 
-Nemám repo. Nemám vybrané technologie. Nemám databázi ani první obrazovku. Mám přibližně půl roku problémů, které jsem se snažil řešit, a asi týden starou myšlenku, že bych si na to možná měl napsat vlastní nástroj.
+Neměl jsem repo. Neměl jsem vybrané technologie. Neměl jsem databázi ani první obrazovku. Měl jsem přibližně půl roku problémů, které jsem se snažil řešit, a asi týden starou myšlenku, že bych si na to možná měl napsat vlastní nástroj.
 
 Nevzniklo to u počítače ani při žádném brainstormingu. Nevzniklo to s větou, že mám skvělý nápad na aplikaci. Vznikalo to mezi špatným materiálem, roztrženou páskou, výrobkem smontovaným dřív, než jsem ho stihl označit, a jednou obyčejnou větou o tom, že se tady na záznamy nehraje.
 
-Takže teď mě čeká ta jednodušší část. Zjistit, v čem to vlastně napíšu.
+---
+
+## A pak uplynulo pár měsíců
+
+Dneska už je to jinak. Prototyp modulu Alibi existuje a je v testu. Není hezký, není hotový a jsem si jistý, že na něm ještě najdu spoustu věcí, které jsem měl udělat jinak. Ale dělá přesně to, co jsem po něm chtěl: zapíšu, co jsem našel, nic se nesmaže, každá změna zůstane dohledatelná.
+
+Postupně se pouštím i do metrologie, protože tam to začíná být zajímavé. Měřidla, kalibrace, historie, kdo co kdy měřil. Přesně ta oblast, kde se stejná informace píše na pět míst.
+
+Byl jsem také na strojírenském veletrhu. Chodit mezi stánky s lidmi, kteří řeší kvalitu softwarem, byla zvláštní zkušenost. Zjistil jsem, že nejsem jediný, koho tahle otázka napadla, a že se ještě pořád dá dělat líp. Odjížděl jsem s hlavou plnou nápadů a seznamem věcí, které chci vyzkoušet.
+
+---
