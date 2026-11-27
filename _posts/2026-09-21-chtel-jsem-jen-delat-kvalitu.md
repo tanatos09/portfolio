@@ -1,3 +1,4 @@
+---
 layout: post
 title: "Chtěl jsem dělat kvalitu. Nikdo mi neřekl, že to znamená chodit po hale s páskou."
 date: 2026-09-21
@@ -10,7 +11,6 @@ reading_time: 6
 demo: false
 ---
 
---------
 
 Nastoupil jsem do nové práce s tím, že budu dělat kvalitu.
 
